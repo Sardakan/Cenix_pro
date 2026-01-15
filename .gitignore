@@ -1,0 +1,19 @@
+# Игнорировать все папки node_modules
+**/node_modules/
+
+# Игнорировать файлы результатов
+products-api.txt
+results.txt
+output.txt
+
+# Логи
+*.log
+npm-debug.log*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Окружение
+.env
+.env.local
